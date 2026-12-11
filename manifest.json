@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Tab Faders",
+  "version": "1.0.0",
+  "minimum_chrome_version": "116",
+  "description": "Mix audio from multiple tabs with independent 0–600% volume controls.",
+  "permissions": [
+    "activeTab",
+    "tabCapture",
+    "offscreen",
+    "tabs"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Tab Faders",
+    "default_popup": "mixer.html"
+  },
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}

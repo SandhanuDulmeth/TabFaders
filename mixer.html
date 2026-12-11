@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><title>Tab Faders</title>
+  <link rel="stylesheet" href="mixer.css"><script src="mixer.js" defer></script>
+</head>
+<body>
+<header><img src="icon48.png" width="38" height="38" alt=""><h1>Tab Faders</h1><span id="count"></span></header>
+<main>
+  <p id="error" role="alert" hidden></p>
+  <section id="invite" hidden><div class="eyebrow">CURRENT TAB</div><strong id="current"></strong><button id="add">Add to mixer</button></section>
+  <div id="channels"></div>
+  <section id="others" hidden><h2>Tabs playing audio</h2><div id="links"></div></section>
+  <p id="empty" hidden>Open Tab Faders on a website to add its audio to the mixer.</p>
+</main>
+<template id="channel"><article>
+  <div class="top"><div class="identity"><div class="eyebrow scope"></div><button class="tab-title" title="Switch to tab"></button></div><label class="reading"><input class="number" type="number" min="0" max="600" step="1" aria-label="Exact volume percentage"><span>%</span></label></div>
+  <input class="fader" type="range" min="0" max="600" step="1">
+  <div class="scale" aria-hidden="true"><span>0</span><span>100</span><span>600%</span></div>
+  <div class="actions"><button class="mute">Mute</button><button class="reset">Reset to 100%</button><button class="remove">Remove</button></div>
+</article></template>
+</body></html>
